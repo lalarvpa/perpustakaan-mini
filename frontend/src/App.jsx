@@ -16,12 +16,16 @@ export default function App() {
   }
   return (
     <main>
-      <h1>Perpustakaan Mini</h1>
-      <nav>{Object.keys(pages).map(p =>
-        <button key={p} className={p === page ? 'on' : ''} onClick={() => { setPage(p); setError('') }}>{p}</button>)}
-      </nav>
-      {error && <p role="alert">{error}</p>}
-      <Page run={run} />
+      <header>
+        <div className="brand"><img src="/logo.png" alt="" />books</div>
+        <nav>{Object.keys(pages).map(p =>
+          <button key={p} className={p === page ? 'on' : ''} onClick={() => { setPage(p); setError('') }}>{p}</button>)}
+        </nav>
+      </header>
+      <div className="panel">
+        {error && <p role="alert">{error}</p>}
+        <Page run={run} />
+      </div>
     </main>
   )
 }

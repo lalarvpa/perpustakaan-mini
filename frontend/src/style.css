@@ -1,19 +1,20 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@700&display=swap');
-body { margin: 0; font-family: system-ui, sans-serif; background: #f3f6f5; color: #17302b; }
-main { max-width: 760px; margin: auto; padding: 24px 16px; overflow-x: auto; }
-nav, form { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
-input, select, button { font: inherit; padding: 8px 12px; border: 1px solid #9bb5ae; border-radius: 6px; background: #fff; color: inherit; }
-button { cursor: pointer; margin-right: 4px; }
-button.on, form button:not([type=button]) { background: #8e1111; color: #fff; }
-table { width: 100%; border-collapse: collapse; margin-top: 12px; background: #fff; }
-th, td { text-align: left; padding: 10px; border-bottom: 1px solid #dbe5e2; }
-[role=alert] { background: #fde8e6; color: #9b1c12; padding: 12px; border-radius: 6px; }
-body { font-family: Inter, system-ui, sans-serif; color: #3a1212; background: linear-gradient(160deg, #8e1111, #e84a4a) fixed; min-height: 100vh; }
-h1 { font-family: Lora, serif; color: #fff; }
-main > nav { background: #6e0d0d; padding: 8px; border-radius: 999px; }
-main > nav button { background: transparent; border: 0; color: #fff; }
-main > nav button.on { background: #fff8ee; color: #3a1212; }
-main > form, main > table, main > p, main > input, main > select { background-color: #fff8ee; }
-main > form { padding: 12px; border-radius: 8px; }
-main > p { padding: 12px; border-radius: 6px; }
-main > p[role=alert] { background-color: #fde8e6; }
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap');
+
+body { margin: 0; min-height: 100vh; font-family: Nunito, sans-serif; color: #fff;
+  background: radial-gradient(circle at 50% 0, #f6d5d5, transparent 45%), linear-gradient(135deg, #f05050, #b81c1c 50%, #e08a8a) fixed; }
+main { max-width: 900px; margin: auto; padding: 24px 16px; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; }
+.brand { display: flex; align-items: center; gap: 8px; font-size: 30px; }
+.brand img { height: 36px; }
+nav, form { display: flex; flex-wrap: wrap; gap: 12px; }
+form { margin-bottom: 12px; }
+.panel { background: linear-gradient(#a51616, #5c0b0b); border-radius: 10px; padding: 20px; overflow-x: auto; }
+input, select, button { font: inherit; padding: 6px 12px; border: 1px solid #f03e3e; border-radius: 8px; background: #fff; color: #555; }
+form input, form select { flex: 1; min-width: 140px; }
+button { cursor: pointer; margin-right: 6px; }
+form button:not([type=button]) { background: #f03e3e; border-color: #fff; color: #fff; }
+nav button { background: transparent; border: 0; color: #fff; font-size: 18px; border-radius: 999px; }
+nav button.on { background: rgba(255, 255, 255, 0.25); }
+table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+th, td { text-align: left; padding: 10px 6px; border-bottom: 1px solid rgba(255, 255, 255, 0.5); }
+[role=alert] { background: #fde8e6; color: #9b1c12; padding: 10px; border-radius: 8px; }
